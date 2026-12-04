@@ -13,3 +13,7 @@ jobs:
     steps:
       - name: Hello World
         run: echo "Hello World"
+
+
+      - name: 명령어 실행
+        run: echo "Good Mornig"
